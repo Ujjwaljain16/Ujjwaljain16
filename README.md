@@ -2,7 +2,7 @@
 
 <a href="mailto:jainujjwal1609@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/open-pill-light.svg" /><img src="./assets/open-pill.svg" width="340" alt="Open to internships and roles. Click to email." /></picture></a>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img src="./assets/hero.svg" width="100%" alt="Ujjwal Jain: backend, databases, GenAI. 15 merged PRs upstream across Apache Superset, Kubernetes, Vitest and Appwrite." /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img src="./assets/hero.svg" width="100%" alt="Ujjwal Jain: backend, databases, GenAI. 17 merged PRs upstream across Apache Superset, Metacog Hypergraph, Kubernetes Gateway API, Vitest and Appwrite." /></picture>
 
 <a href="https://www.ujjwaljain16.me/"><img src="https://img.shields.io/badge/Portfolio-121936?style=for-the-badge&logo=safari&logoColor=FFB454" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/ujjwal-jain-306b60323/"><img src="https://img.shields.io/badge/LinkedIn-121936?style=for-the-badge&logo=linkedin&logoColor=5B8CFF" alt="LinkedIn" /></a>
@@ -12,13 +12,13 @@
 
 <h3>measured, not claimed</h3>
 
-<a href="https://www.ujjwaljain16.me/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/receipts-light.svg" /><img src="./assets/receipts.svg" width="100%" alt="Benchmarks. CampusSlot overlap query at 200,000 bookings: 2,469 pages read before, 30 after a GiST index. Fuze semantic search p50 latency: 3,026 ms to 1,661 ms at best run, 45 percent faster, about 900 ms still unexplained. CampusSlot bad-release drill: automatic rollback at 62 s, 0 of 4,800 user requests failed." /></picture></a>
+<a href="https://www.ujjwaljain16.me/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/receipts-light.svg" /><img src="./assets/receipts.svg" width="100%" alt="Benchmarks. CampusSlot overlap query at 200,000 bookings: 2,469 pages read before, 30 after a GiST index. Fuze semantic search p50 latency: 3,026 ms to 1,661 ms, 45 percent faster, about 900 ms still unexplained. CampusSlot bad release: 535 of 1,800 requests failed on a plain Deployment, 27 as a canary that aborted itself at 79 s. Warrant: of 77 wrong done claims from real models, the hidden-test gate accepted 3.9 percent." /></picture></a>
 
 <p><picture><source media="(prefers-color-scheme: light)" srcset="./assets/trace-light.svg" /><img src="./assets/trace.svg" width="100%" alt="Where one Fuze semantic search spends its time: Postgres executes the query in 2 ms of a 1,686 ms request; about 900 ms of the database call is not yet explained." /></picture></p>
 
-<h3>upstream: 15 merged PRs</h3>
+<h3>upstream: 17 merged PRs</h3>
 
-<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AUjjwaljain16+-user%3AUjjwaljain16"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/upstream-light.svg" /><img src="./assets/upstream.svg" width="100%" alt="15 merged pull requests upstream. apache/superset: 9, RLS cache isolation, permission migration, key rotation. kubernetes-sigs/gateway-api: 2, conformance suite fixes. vitest-dev/vitest: 2. appwrite/appwrite: 1, MFA recovery-code validation. metacoglabs/hypergraph: 1, WAL recovery." /></picture></a>
+<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AUjjwaljain16+-user%3AUjjwaljain16"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/upstream-light.svg" /><img src="./assets/upstream.svg" width="100%" alt="17 merged pull requests upstream. apache/superset: 10, RLS cache isolation, permission migration, key rotation. kubernetes-sigs/gateway-api: 2, conformance suite fixes. vitest-dev/vitest: 2. metacoglabs/hypergraph: 2, WAL recovery and durable retries. appwrite/appwrite: 1, MFA recovery-code validation. In review: superset #46163, airavata-custos #774 and #772." /></picture></a>
 
 <h3>writing</h3>
 
