@@ -1,107 +1,153 @@
-<div align="center">
-
-<a href="mailto:jainujjwal1609@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/open-pill-light.svg" /><img src="./assets/open-pill.svg" width="340" alt="Open to internships and roles. Click to email." /></picture></a>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img src="./assets/hero.svg" width="100%" alt="Ujjwal Jain: backend, databases, GenAI. 17 merged PRs upstream across Apache Superset, Metacog Hypergraph, Kubernetes Gateway API, Vitest and Appwrite." /></picture>
-
-<a href="https://www.ujjwaljain16.me/"><img src="https://img.shields.io/badge/Portfolio-121936?style=for-the-badge&logo=safari&logoColor=FFB454" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/ujjwal-jain-306b60323/"><img src="https://img.shields.io/badge/LinkedIn-121936?style=for-the-badge&logo=linkedin&logoColor=5B8CFF" alt="LinkedIn" /></a>
-<a href="mailto:jainujjwal1609@gmail.com"><img src="https://img.shields.io/badge/Email-121936?style=for-the-badge&logo=gmail&logoColor=FFB454" alt="Email" /></a>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" /><img src="./assets/terminal.svg" width="100%" alt="Terminal session. whoami: Ujjwal Jain, CS undergrad at BITS Pilani. Focus: backend, database internals, distributed systems, GenAI. Exploring: Go distributed systems, storage engines, RAG retrieval. Philosophy: build it from scratch, measure it, publish the number you got." /></picture>
-
-<h3>measured, not claimed</h3>
-
-<a href="https://www.ujjwaljain16.me/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/receipts-light.svg" /><img src="./assets/receipts.svg" width="100%" alt="Benchmarks. CampusSlot overlap query at 200,000 bookings: 2,469 pages read before, 30 after a GiST index. Fuze semantic search p50 latency: 3,026 ms to 1,661 ms, 45 percent faster, about 900 ms still unexplained. CampusSlot bad release: 535 of 1,800 requests failed on a plain Deployment, 27 as a canary that aborted itself at 79 s. Warrant: of 77 wrong done claims from real models, the hidden-test gate accepted 3.9 percent." /></picture></a>
-
-<p><picture><source media="(prefers-color-scheme: light)" srcset="./assets/trace-light.svg" /><img src="./assets/trace.svg" width="100%" alt="Where one Fuze semantic search spends its time: Postgres executes the query in 2 ms of a 1,686 ms request; about 900 ms of the database call is not yet explained." /></picture></p>
-
-<h3>upstream: 17 merged PRs</h3>
-
-<a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AUjjwaljain16+-user%3AUjjwaljain16"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/upstream-light.svg" /><img src="./assets/upstream.svg" width="100%" alt="17 merged pull requests upstream. apache/superset: 10, RLS cache isolation, permission migration, key rotation. kubernetes-sigs/gateway-api: 2, conformance suite fixes. vitest-dev/vitest: 2. metacoglabs/hypergraph: 2, WAL recovery and durable retries. appwrite/appwrite: 1, MFA recovery-code validation. In review: superset #46163, airavata-custos #774 and #772." /></picture></a>
-
-<h3>writing</h3>
-
-<div align="left">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/cortex-hero-mobile-light.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/cortex-hero-mobile.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cortex-hero-light.svg" />
+  <img src="./assets/cortex-hero.svg" width="100%" alt="Ujjwal Jain. Backend, databases and applied AI. A custom UJ processor connects services, MiniDB storage, Fuze retrieval and Warrant verification. BITS Pilani CS 2028. Open to SDE internships." />
+</picture>
 
 <p>
-<a href="https://medium.com/@jainujjwal1609/why-postgresql-ignored-my-gist-index-until-i-rewrote-the-overlap-query-feb971225225"><b>Why PostgreSQL Ignored My GiST Index Until I Rewrote the Overlap Query</b></a> <sub>· Oct 2026 · PostgreSQL</sub><br/>
-<sub>200,000 bookings, one “is this room free?” query, and a full table scan until the query changed shape.</sub>
+  <a href="https://www.ujjwaljain16.me/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/cortex-portfolio-light.svg" /><img src="./assets/cortex-portfolio.svg" width="160" alt="Explore my portfolio" /></picture></a>
+  <a href="https://www.ujjwaljain16.me/resume.pdf"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/cortex-resume-light.svg" /><img src="./assets/cortex-resume.svg" width="160" alt="Read my résumé" /></picture></a>
+  <a href="https://www.linkedin.com/in/ujjwal-jain-306b60323/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/cortex-linkedin-light.svg" /><img src="./assets/cortex-linkedin.svg" width="160" alt="Connect on LinkedIn" /></picture></a>
+  <a href="mailto:jainujjwal1609@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/cortex-email-light.svg" /><img src="./assets/cortex-email.svg" width="160" alt="Email Ujjwal" /></picture></a>
 </p>
 
+I'm a CS undergraduate at **BITS Pilani**, working across backend engineering, databases and applied AI. I build end to end, investigate the bottlenecks, and write down what changed and what still needs work.
+
+Currently exploring **distributed systems in Go**, **storage engines**, and **retrieval quality**. Looking for **SDE internships** across backend, full-stack and applied AI.
+
+<br />
+
+<h3><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/cortex-section-proof-mobile-light.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/cortex-section-proof-mobile.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cortex-section-proof-light.svg" />
+  <img src="./assets/cortex-section-proof.svg" width="100%" alt="01 / Proof of work. Measured engineering." />
+</picture></h3>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/cortex-proof-mobile-light.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/cortex-proof-mobile.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cortex-proof-light.svg" />
+  <img src="./assets/cortex-proof.svg" width="100%" alt="18 merged upstream pull requests across five repositories. CampusSlot: 98.8% fewer database pages read at 200,000 bookings. Fuze: 45% lower median semantic-search latency. Context and evidence below." />
+</picture>
+
+<sub>[Merged PRs ↗](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AUjjwaljain16+-user%3AUjjwaljain16) · [Database investigation ↗](https://www.ujjwaljain16.me/investigations) · [Search measurements ↗](https://www.ujjwaljain16.me/projects/fuze)</sub>
+
+<details>
+<summary><b>What those numbers actually measure</b></summary>
+
+- **18 upstream PRs:** merged contributions to five repositories I don't own. Checked against GitHub on 13 December 2026; this is a snapshot, not a live counter.
+- **CampusSlot:** an overlap query at **200,000 bookings** went from **2,469 to 30 database pages read** after changing the query shape and using its GiST index. This measures pages read, not a 98.8% reduction in end-to-end latency.
+- **Fuze:** measured median semantic-search latency fell from **3,026 to 1,661 ms** after reducing roughly ten database round trips to one. The record still identifies around **900 ms of unexplained time**; this is a measured comparison, not an uptime or production SLA claim.
+
+[Read the investigations and their methods →](https://www.ujjwaljain16.me/investigations)
+
+</details>
+
+<br />
+
+<h3><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/cortex-section-upstream-mobile-light.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/cortex-section-upstream-mobile.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cortex-section-upstream-light.svg" />
+  <img src="./assets/cortex-section-upstream.svg" width="100%" alt="02 / Open source. Work that landed upstream." />
+</picture></h3>
+
+Bug fixes, regression tests and maintainer review. **18 merged PRs · 5 repositories.**
+
+<table width="100%">
+  <thead><tr><th align="left">Repository</th><th>Merged</th><th align="left">A few things I worked on</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://github.com/apache/superset"><img src="./assets/org-apache.png" width="26" height="26" alt="Apache organization logo" /> <b>Apache Superset</b></a></td><td align="center"><b>11</b></td><td><a href="https://github.com/apache/superset/pull/43985">RLS-aware caching</a>, <a href="https://github.com/apache/superset/pull/46446">dataset versioning</a>, <a href="https://github.com/apache/superset/pull/46163">user-deletion policy</a></td></tr>
+    <tr><td><a href="https://github.com/kubernetes-sigs/gateway-api"><img src="./assets/org-kubernetes-sigs.png" width="26" height="26" alt="Kubernetes SIGs organization logo" /> <b>Kubernetes Gateway API</b></a></td><td align="center"><b>2</b></td><td><a href="https://github.com/kubernetes-sigs/gateway-api/pull/5401">Nil-group panic</a> and <a href="https://github.com/kubernetes-sigs/gateway-api/pull/5398">conformance output</a></td></tr>
+    <tr><td><a href="https://github.com/metacoglabs/hypergraph"><img src="./assets/org-metacoglabs.png" width="26" height="26" alt="Metacog Labs organization logo" /> <b>Metacog Hypergraph</b></a></td><td align="center"><b>2</b></td><td><a href="https://github.com/metacoglabs/hypergraph/pull/92">Recovery checkpoints</a> and <a href="https://github.com/metacoglabs/hypergraph/pull/106">durable retries</a></td></tr>
+    <tr><td><a href="https://github.com/vitest-dev/vitest"><img src="./assets/org-vitest-dev.png" width="26" height="26" alt="Vitest organization logo" /> <b>Vitest</b></a></td><td align="center"><b>2</b></td><td><a href="https://github.com/vitest-dev/vitest/pull/9213">Nested test selection</a> and <a href="https://github.com/vitest-dev/vitest/pull/9214">typecheck diagnostics</a></td></tr>
+    <tr><td><a href="https://github.com/appwrite/appwrite"><img src="./assets/org-appwrite.png" width="26" height="26" alt="Appwrite organization logo" /> <b>Appwrite</b></a></td><td align="center"><b>1</b></td><td><a href="https://github.com/appwrite/appwrite/pull/10925">MFA recovery-code validation</a></td></tr>
+  </tbody>
+</table>
+
+<sub>[Browse all merged contributions →](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AUjjwaljain16+-user%3AUjjwaljain16)</sub>
+
+<br />
+
+<h3><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/cortex-section-stack-mobile-light.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/cortex-section-stack-mobile.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cortex-section-stack-light.svg" />
+  <img src="./assets/cortex-section-stack.svg" width="100%" alt="03 / The toolbox. Tools I build with." />
+</picture></h3>
+
+<p><sub><b>LANGUAGES</b></sub></p>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack-languages-light.svg" /><img src="./assets/stack-languages.svg" height="40" alt="Python, TypeScript, JavaScript, Java, Go" /></picture>
+
+<p><sub><b>BACKEND &amp; WEB</b></sub></p>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack-backend-light.svg" /><img src="./assets/stack-backend.svg" height="40" alt="FastAPI, Flask, Node.js, Express, Next.js, React, Tailwind, Spring" /></picture>
+
+<p><sub><b>DATABASES</b></sub></p>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack-databases-light.svg" /><img src="./assets/stack-databases.svg" height="40" alt="PostgreSQL, MySQL, SQLite, MongoDB, Redis, Supabase" /></picture>
+
+<p><sub><b>AI &amp; RETRIEVAL</b></sub></p>
 <p>
-<a href="https://medium.com/@jainujjwal1609/i-found-a-weird-number-on-instagram-and-it-turned-into-a-system-design-lesson-227d4fa533f2"><b>I Found a Weird Number on Instagram, and It Turned Into a System Design Lesson</b></a> <sub>· Sep 2026 · system design</sub><br/>
-<sub>The profile showed one following count and the HTML another. Tracing why.</sub>
+  <img src="./assets/stack-ai-langchain.svg" height="26" alt="LangChain" />
+  <img src="./assets/stack-ai-langgraph.svg" height="26" alt="LangGraph" />
+  <img src="./assets/stack-ai-mcp.svg" height="26" alt="MCP" />
+  <img src="./assets/stack-ai-pgvector.svg" height="26" alt="pgvector" />
+  <img src="./assets/stack-ai-embeddings.svg" height="26" alt="Embeddings" />
+  <img src="./assets/stack-ai-llm.svg" height="26" alt="LLM APIs" />
 </p>
 
-<p>
-<a href="https://medium.com/@jainujjwal1609/anatomy-of-a-colab-disaster-how-a-fashion-mnist-assignment-turned-into-a-lesson-on-fault-bf9cb794ec4e"><b>Anatomy of a Colab Disaster</b></a> <sub>· Jun 2026 · MLOps</sub><br/>
-<sub>A Fashion-MNIST assignment that became a lesson in fault tolerance, identity design and performance.</sub>
-</p>
+<p><sub><b>DEVOPS &amp; CLOUD</b></sub></p>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack-devops-light.svg" /><img src="./assets/stack-devops.svg" height="40" alt="Docker, Kubernetes, Terraform, AWS, GitHub Actions, Linux, Git" /></picture>
 
-<p>
-<a href="https://medium.com/@jainujjwal1609/i-shipped-a-pwa-and-it-broke-in-ways-i-didnt-expect-here-s-what-i-wish-i-knew-a40fbd2ae99d"><b>I Shipped a PWA and It Broke in Ways I Didn’t Expect</b></a> <sub>· Mar 2026 · service workers</sub><br/>
-<sub>Stale caches and the bug users swore was still there after the fix shipped.</sub>
-</p>
+<p><sub><b>TESTING &amp; OBSERVABILITY</b></sub></p>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stack-testing-light.svg" /><img src="./assets/stack-testing.svg" height="40" alt="Vitest, Jest, Postman, Prometheus, Grafana" /></picture>
 
-<p>
-<a href="https://medium.com/@jainujjwal1609/your-tabs-are-none-of-my-servers-business-building-vaulttabs-and-the-engineering-tradeoffs-behind-417565293e15"><b>Your Tabs Are None of My Server’s Business</b></a> <sub>· Feb 2026 · cryptography</sub><br/>
-<sub>Building zero-knowledge tab sync: client-side cryptography, MV3 survival tactics and the tradeoffs.</sub>
-</p>
+<br />
 
-<p>
-<a href="https://medium.com/@jainujjwal1609/the-idea-fit-in-20-lines-making-it-correct-took-over-200-982e44dff61b"><b>The Idea Fit in 20 Lines. Making It Correct Took Over 200.</b></a> <sub>· Feb 2026 · testing</sub><br/>
-<sub>Algorithmic complexity versus integration complexity, and why the second one is harder.</sub>
-</p>
+<h3><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/cortex-section-writing-mobile-light.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/cortex-section-writing-mobile.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cortex-section-writing-light.svg" />
+  <img src="./assets/cortex-section-writing.svg" width="100%" alt="04 / Field notes. Writing from the build." />
+</picture></h3>
 
-<p>
-<a href="https://medium.com/@jainujjwal1609/when-turned-into-%C3%B0-a-deep-dive-into-base64-unicode-and-a-silent-javascript-bug-85be48bec797"><b>When 👍 Turned Into ð</b></a> <sub>· Feb 2026 · debugging</sub><br/>
-<sub>UTF-8 bytes read as UTF-16: how a file name broke silently in stack traces, via Base64 and Unicode.</sub>
-</p>
+<p><a href="https://medium.com/@jainujjwal1609/why-postgresql-ignored-my-gist-index-until-i-rewrote-the-overlap-query-feb971225225"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/cortex-writing-postgres-mobile-light.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/cortex-writing-postgres-mobile.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cortex-writing-postgres-light.svg" />
+  <img src="./assets/cortex-writing-postgres.svg" width="100%" alt="Read: Why PostgreSQL Ignored My GiST Index Until I Rewrote the Overlap Query. Databases, October 2026." />
+</picture></a></p>
 
-</div>
+<sub>200,000 bookings, a full scan, and the query shape that made the index useful.</sub>
 
-<a href="https://medium.com/@jainujjwal1609"><img src="https://img.shields.io/badge/All%20posts%20on%20Medium-121936?style=for-the-badge&logo=medium&logoColor=FFB454" alt="All posts on Medium" /></a>
+<p><a href="https://medium.com/@jainujjwal1609/your-tabs-are-none-of-my-servers-business-building-vaulttabs-and-the-engineering-tradeoffs-behind-417565293e15"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/cortex-writing-privacy-mobile-light.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/cortex-writing-privacy-mobile.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cortex-writing-privacy-light.svg" />
+  <img src="./assets/cortex-writing-privacy.svg" width="100%" alt="Read: Your Tabs Are None of My Server's Business. Security, February 2026." />
+</picture></a></p>
 
-<h3>stack</h3>
+<sub>Client-side encryption, browser-extension constraints, and the tradeoffs behind tab sync.</sub>
 
-<p>
-<sub><b>LANGUAGES</b></sub><br/>
-<picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,go&theme=light" /><img src="https://skillicons.dev/icons?i=py,ts,js,java,go&theme=dark" height="40" alt="Python, TypeScript, JavaScript, Java, Go" /></picture>
-</p>
+<p><a href="https://medium.com/@jainujjwal1609/the-idea-fit-in-20-lines-making-it-correct-took-over-200-982e44dff61b"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/cortex-writing-correctness-mobile-light.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/cortex-writing-correctness-mobile.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/cortex-writing-correctness-light.svg" />
+  <img src="./assets/cortex-writing-correctness.svg" width="100%" alt="Read: The Idea Fit in 20 Lines. Making It Correct Took Over 200. Engineering, February 2026." />
+</picture></a></p>
 
-<p>
-<sub><b>BACKEND &amp; WEB</b></sub><br/>
-<picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,nextjs,react,tailwind,spring&theme=light" /><img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,nextjs,react,tailwind,spring&theme=dark" height="40" alt="FastAPI, Flask, Node.js, Express, Next.js, React, Tailwind, Spring" /></picture>
-</p>
+<sub>What happens when a small algorithm meets the rest of the system.</sub>
 
-<p>
-<sub><b>DATABASES</b></sub><br/>
-<picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,supabase&theme=light" /><img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,supabase&theme=dark" height="40" alt="PostgreSQL, MySQL, SQLite, MongoDB, Redis, Supabase" /></picture>
-</p>
+<sub>[All writing on Medium →](https://medium.com/@jainujjwal1609) · [Engineering decisions →](https://www.ujjwaljain16.me/decisions)</sub>
 
-<p>
-<sub><b>AI &amp; RETRIEVAL</b></sub><br/>
-<img src="https://img.shields.io/badge/LangChain-121936?style=for-the-badge" alt="LangChain" />
-<img src="https://img.shields.io/badge/LangGraph-121936?style=for-the-badge" alt="LangGraph" />
-<img src="https://img.shields.io/badge/MCP-121936?style=for-the-badge" alt="MCP" />
-<img src="https://img.shields.io/badge/pgvector-121936?style=for-the-badge" alt="pgvector" />
-<img src="https://img.shields.io/badge/Embeddings-121936?style=for-the-badge" alt="Embeddings" />
-<img src="https://img.shields.io/badge/LLM%20APIs-121936?style=for-the-badge" alt="LLM APIs" />
-</p>
+<br />
 
-<p>
-<sub><b>DEVOPS &amp; CLOUD</b></sub><br/>
-<picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,kubernetes,terraform,aws,githubactions,linux,git&theme=light" /><img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,aws,githubactions,linux,git&theme=dark" height="40" alt="Docker, Kubernetes, Terraform, AWS, GitHub Actions, Linux, Git" /></picture>
-</p>
-
-<p>
-<sub><b>TESTING &amp; OBSERVABILITY</b></sub><br/>
-<picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vitest,jest,postman,prometheus,grafana&theme=light" /><img src="https://skillicons.dev/icons?i=vitest,jest,postman,prometheus,grafana&theme=dark" height="40" alt="Vitest, Jest, Postman, Prometheus, Grafana" /></picture>
-</p>
-
-<br/><br/>
-
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" /><img src="./assets/footer.svg" width="100%" alt="still learning, still building" /></picture>
-
-</div>
+<a href="mailto:jainujjwal1609@gmail.com">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/cortex-footer-mobile-light.svg" />
+    <source media="(max-width: 600px)" srcset="./assets/cortex-footer-mobile.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/cortex-footer-light.svg" />
+    <img src="./assets/cortex-footer.svg" width="100%" alt="Open to SDE internships. Let's build something that holds up. Email jainujjwal1609@gmail.com." />
+  </picture>
+</a>

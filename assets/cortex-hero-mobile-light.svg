@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="680" viewBox="0 0 640 680" role="img" aria-label="Ujjwal Jain. Backend, databases and applied AI. BITS Pilani CS 2028. Open to SDE internships."><title>Ujjwal Jain. Backend, databases and applied AI. BITS Pilani CS 2028. Open to SDE internships.</title><defs>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#596c5b" opacity=".27"/></pattern>
+  <radialGradient id="atmosphere"><stop stop-color="#ceff79" stop-opacity=".13"/><stop offset="1" stop-color="#ceff79" stop-opacity="0"/></radialGradient>
+  <radialGradient id="orb" cx=".3" cy=".2" r=".85"><stop stop-color="#c8d9cf"/><stop offset=".7" stop-color="#ffffff"/><stop offset="1" stop-color="#f5f6f0"/></radialGradient>
+  <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ceff79"/><stop offset=".45" stop-color="#596c5b"/><stop offset="1" stop-color="#215d7e"/></linearGradient>
+  <clipPath id="sphere-clip"><circle r="172"/></clipPath>
+  </defs><style>.orbit{transform-origin:0 0;animation:orbit 36s linear infinite}.dash{animation:dash 18s linear infinite}@keyframes orbit{to{transform:rotate(360deg)}}@keyframes dash{to{stroke-dashoffset:-160}}@media(prefers-reduced-motion:reduce){.orbit,.dash{animation:none}}</style><g font-family="Segoe UI, Helvetica, Arial, sans-serif"><rect x=".5" y=".5" width="639" height="679" rx="18" fill="#f5f6f0" stroke="#d4d9cd"/><rect x="300" y="1" width="339" height="678" fill="url(#dots)"/>
+    <text x="32" y="43" font-size="13" fill="#1c2721" font-family="Consolas, Monaco, monospace" letter-spacing="2">UJ / CORTEX</text>
+    <path d="M357 21h232l20 20-20 20h-232Z" fill="#ceff79"/>
+    <text x="372" y="46" font-size="11" fill="#1e3011" font-family="Consolas, Monaco, monospace" font-weight="bold">OPEN TO SDE INTERNSHIPS</text>
+    <line x1="32" y1="80" x2="608" y2="80" stroke="#d4d9cd" /><text x="27" y="222" font-size="122" fill="#1c2721" font-weight="800" letter-spacing="-7">UJJWAL</text><text x="25" y="344" font-size="122" fill="#3f650b" font-weight="800" letter-spacing="-7">JAIN.</text><g transform="translate(493 468) scale(0.49)">
+    <circle r="264" fill="url(#atmosphere)"/>
+    <path d="M-244-102v-96h88M156-198h88v96M244 105v99h-88M-156 204h-88v-99" fill="none" stroke="#d4d9cd" stroke-dasharray="2 6"/>
+    <g fill="none" stroke="#596c5b" stroke-width="1.3">
+      <path d="M0-92v-42M100 0h34M0 92v48M-100 0h-34"/>
+      <path d="M-54-92v-24h-59v-40M54-92v-24h59v-40M100 36h20v61h63v24M-100 36h-20v61h-63v24"/>
+      <path d="M54 92v32h54v64M-54 92v32h-54v64M-100-36h-22v-52h-59M100-36h22v-52h59"/>
+    </g>
+    <g stroke="#3f650b" stroke-width="2.2" opacity=".7"><path d="M-54-92v16M-54 76v16M-100 -54h16M84 -54h16"/><path d="M-36-92v16M-36 76v16M-100 -36h16M84 -36h16"/><path d="M-18-92v16M-18 76v16M-100 -18h16M84 -18h16"/><path d="M0-92v16M0 76v16M-100 0h16M84 0h16"/><path d="M18-92v16M18 76v16M-100 18h16M84 18h16"/><path d="M36-92v16M36 76v16M-100 36h16M84 36h16"/><path d="M54-92v16M54 76v16M-100 54h16M84 54h16"/></g>
+    <path d="M-84-76H64l20 20V76H-64l-20-20Z" fill="#ffffff" stroke="#3f650b" stroke-width="1.8"/>
+    <rect x="-67" y="-58" width="134" height="116" rx="5" fill="#e8f2dc" stroke="#596c5b" stroke-opacity=".45"/>
+    <text x="0" y="-29" font-size="8" fill="#59685e" font-family="Consolas, Monaco, monospace" text-anchor="middle" letter-spacing=".6">ENGINEERING CORE</text>
+    <text x="-2" y="23" font-size="64" fill="#1c2721" text-anchor="middle" font-weight="800" letter-spacing="-4">UJ</text>
+    <text x="0" y="46" font-size="9" fill="#3f650b" font-family="Consolas, Monaco, monospace" text-anchor="middle">@ujjwaljain16</text>
+    <path d="M-75-65h10m-5-5v10M65 65h10m-5-5v10" stroke="#596c5b"/>
+    <g transform="translate(-65 -198)"><path d="M8 .5h114l8 8v55H.5v-55Z" fill="#ffffff" stroke="#d4d9cd"/>
+    <path d="M12 0h26" stroke="#3f650b" stroke-width="2"/>
+    <text x="65" y="27" font-size="14" fill="#1c2721" font-family="Consolas, Monaco, monospace" text-anchor="middle" font-weight="bold">SERVICES</text>
+    <text x="65" y="48" font-size="9" fill="#59685e" font-family="Consolas, Monaco, monospace" text-anchor="middle">GO / PYTHON</text></g>
+    <g transform="translate(134 -32)"><path d="M8 .5h94l8 8v55H.5v-55Z" fill="#ffffff" stroke="#d4d9cd"/>
+    <path d="M12 0h26" stroke="#3f650b" stroke-width="2"/>
+    <text x="55" y="27" font-size="14" fill="#1c2721" font-family="Consolas, Monaco, monospace" text-anchor="middle" font-weight="bold">MiniDB</text>
+    <text x="55" y="48" font-size="9" fill="#59685e" font-family="Consolas, Monaco, monospace" text-anchor="middle">B+ TREE / WAL</text></g>
+    <g transform="translate(-65 140)"><path d="M8 .5h114l8 8v55H.5v-55Z" fill="#ffffff" stroke="#d4d9cd"/>
+    <path d="M12 0h26" stroke="#3f650b" stroke-width="2"/>
+    <text x="65" y="27" font-size="14" fill="#1c2721" font-family="Consolas, Monaco, monospace" text-anchor="middle" font-weight="bold">Fuze</text>
+    <text x="65" y="48" font-size="9" fill="#59685e" font-family="Consolas, Monaco, monospace" text-anchor="middle">VECTOR / RAG</text></g>
+    <g transform="translate(-244 -32)"><path d="M8 .5h94l8 8v55H.5v-55Z" fill="#ffffff" stroke="#d4d9cd"/>
+    <path d="M12 0h26" stroke="#3f650b" stroke-width="2"/>
+    <text x="55" y="27" font-size="14" fill="#1c2721" font-family="Consolas, Monaco, monospace" text-anchor="middle" font-weight="bold">Warrant</text>
+    <text x="55" y="48" font-size="9" fill="#59685e" font-family="Consolas, Monaco, monospace" text-anchor="middle">VERIFY / TEST</text></g>
+    <g fill="#f5f6f0" stroke="#596c5b" stroke-width="1.2"><circle cx="-113" cy="-156" r="3"/><circle cx="113" cy="-156" r="3"/><circle cx="-183" cy="121" r="3"/><circle cx="183" cy="121" r="3"/><circle cx="108" cy="188" r="3"/><circle cx="-108" cy="188" r="3"/></g>
+    <path class="dash" d="M0-134v42M-134 0h34M100 0h34M0 92v48" fill="none" stroke="#3f650b" stroke-width="2.4" stroke-dasharray="5 32"/>
+    <text x="0" y="235" font-size="10" fill="#596c5b" font-family="Consolas, Monaco, monospace" text-anchor="middle" letter-spacing="1.2">YOUR CODE. YOUR SYSTEMS.</text>
+  </g><text x="32" y="421" font-size="19" fill="#1c2721" font-family="Consolas, Monaco, monospace">BACKEND / DATABASES</text><text x="32" y="453" font-size="19" fill="#1c2721" font-family="Consolas, Monaco, monospace">APPLIED AI</text><text x="31" y="529" font-size="27" fill="#59685e" font-weight="500">Curious about the</text><text x="31" y="566" font-size="27" fill="#59685e" font-weight="500">systems underneath.</text><line x1="32" y1="615" x2="608" y2="615" stroke="#d4d9cd" /><text x="32" y="650" font-size="13" fill="#596c5b" font-family="Consolas, Monaco, monospace">BITS PILANI / CS ’28</text><text x="608" y="650" font-size="11" fill="#596c5b" font-family="Consolas, Monaco, monospace" text-anchor="end">BUILD. MEASURE. REPEAT.</text></g></svg>

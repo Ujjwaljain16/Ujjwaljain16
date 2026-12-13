@@ -1,0 +1,4 @@
+preview/
+scripts/build-preview.mjs
+scripts/capture-preview.mjs
+scripts/serve-preview.mjs
