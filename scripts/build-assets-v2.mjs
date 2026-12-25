@@ -174,9 +174,9 @@ function proof(t, mobile) {
     leftH = mobile ? 286 : 360;
   let body = `<rect width="${leftW}" height="${leftH}" rx="17" fill="${t.acid}"/>
     ${text(28, 35, '01 / OPEN SOURCE', 12, t.ink, `${mono} letter-spacing="1.5"`)}
-    ${text(23, mobile ? 184 : 233, '18', mobile ? 158 : 197, t.ink, 'font-weight="750" letter-spacing="-9"')}
+    ${text(23, mobile ? 184 : 233, '20', mobile ? 158 : 197, t.ink, 'font-weight="750" letter-spacing="-9"')}
     ${text(30, mobile ? 225 : 280, 'MERGED UPSTREAM', mobile ? 24 : 26, t.ink, `${mono} font-weight="bold"`)}
-    ${text(30, mobile ? 260 : 320, '5 repositories · checked 13 Dec 2026', mobile ? 16 : 15, t.ink)}
+    ${text(30, mobile ? 260 : 320, '5 repositories · checked 25 Dec 2026', mobile ? 16 : 15, t.ink)}
     <g transform="translate(${leftW - 111} ${mobile ? 126 : 155})" stroke="${t.ink}" fill="none" stroke-width="3"><circle r="13"/><circle cy="69" r="13"/><circle cx="48" cy="33" r="13"/><path d="M0 13v43M0 13c0 25 48-8 48 7"/></g>`;
   const x = mobile ? 0 : 604,
     top = mobile ? 306 : 0,
@@ -198,7 +198,7 @@ function proof(t, mobile) {
   return svg(
     w,
     h,
-    '18 merged upstream PRs across 5 repositories. CampusSlot: 98.8% fewer pages read. Fuze: 45% lower measured median semantic-search latency. Context and sources in README.',
+    '20 merged upstream PRs across 5 repositories. CampusSlot: 98.8% fewer pages read. Fuze: 45% lower measured median semantic-search latency. Context and sources in README.',
     body,
     t,
   );

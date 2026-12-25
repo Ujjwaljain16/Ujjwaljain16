@@ -29,7 +29,7 @@ Currently exploring **distributed systems in Go**, **storage engines**, and **re
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/cortex-proof-mobile-light.svg" />
   <source media="(max-width: 600px)" srcset="./assets/cortex-proof-mobile.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/cortex-proof-light.svg" />
-  <img src="./assets/cortex-proof.svg" width="100%" alt="18 merged upstream pull requests across five repositories. CampusSlot: 98.8% fewer database pages read at 200,000 bookings. Fuze: 45% lower median semantic-search latency. Context and evidence below." />
+  <img src="./assets/cortex-proof.svg" width="100%" alt="20 merged upstream pull requests across five repositories. CampusSlot: 98.8% fewer database pages read at 200,000 bookings. Fuze: 45% lower median semantic-search latency. Context and evidence below." />
 </picture>
 
 <sub>[Merged PRs ↗](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AUjjwaljain16+-user%3AUjjwaljain16) · [Database investigation ↗](https://www.ujjwaljain16.me/investigations) · [Search measurements ↗](https://www.ujjwaljain16.me/projects/fuze)</sub>
@@ -37,7 +37,7 @@ Currently exploring **distributed systems in Go**, **storage engines**, and **re
 <details>
 <summary><b>What those numbers actually measure</b></summary>
 
-- **18 upstream PRs:** merged contributions to five repositories I don't own. Checked against GitHub on 13 December 2026; this is a snapshot, not a live counter.
+- **20 upstream PRs:** merged contributions to five repositories I don't own. Checked against GitHub on 25 December 2026; this is a snapshot, not a live counter.
 - **CampusSlot:** an overlap query at **200,000 bookings** went from **2,469 to 30 database pages read** after changing the query shape and using its GiST index. This measures pages read, not a 98.8% reduction in end-to-end latency.
 - **Fuze:** measured median semantic-search latency fell from **3,026 to 1,661 ms** after reducing roughly ten database round trips to one. The record still identifies around **900 ms of unexplained time**; this is a measured comparison, not an uptime or production SLA claim.
 
@@ -54,12 +54,12 @@ Currently exploring **distributed systems in Go**, **storage engines**, and **re
   <img src="./assets/cortex-section-upstream.svg" width="100%" alt="02 / Open source. Work that landed upstream." />
 </picture></h3>
 
-Bug fixes, regression tests and maintainer review. **18 merged PRs · 5 repositories.**
+Bug fixes, regression tests and maintainer review. **20 merged PRs · 5 repositories.**
 
 <table width="100%">
   <thead><tr><th align="left">Repository</th><th>Merged</th><th align="left">A few things I worked on</th></tr></thead>
   <tbody>
-    <tr><td><a href="https://github.com/apache/superset"><img src="./assets/org-apache.png" width="26" height="26" alt="Apache organization logo" /> <b>Apache Superset</b></a></td><td align="center"><b>11</b></td><td><a href="https://github.com/apache/superset/pull/43985">RLS-aware caching</a>, <a href="https://github.com/apache/superset/pull/46446">dataset versioning</a>, <a href="https://github.com/apache/superset/pull/46163">user-deletion policy</a></td></tr>
+    <tr><td><a href="https://github.com/apache/superset"><img src="./assets/org-apache.png" width="26" height="26" alt="Apache organization logo" /> <b>Apache Superset</b></a></td><td align="center"><b>13</b></td><td><a href="https://github.com/apache/superset/pull/43985">RLS-aware caching</a>, <a href="https://github.com/apache/superset/pull/46446">dataset versioning</a>, <a href="https://github.com/apache/superset/pull/46163">user-deletion policy</a></td></tr>
     <tr><td><a href="https://github.com/kubernetes-sigs/gateway-api"><img src="./assets/org-kubernetes-sigs.png" width="26" height="26" alt="Kubernetes SIGs organization logo" /> <b>Kubernetes Gateway API</b></a></td><td align="center"><b>2</b></td><td><a href="https://github.com/kubernetes-sigs/gateway-api/pull/5401">Nil-group panic</a> and <a href="https://github.com/kubernetes-sigs/gateway-api/pull/5398">conformance output</a></td></tr>
     <tr><td><a href="https://github.com/metacoglabs/hypergraph"><img src="./assets/org-metacoglabs.png" width="26" height="26" alt="Metacog Labs organization logo" /> <b>Metacog Hypergraph</b></a></td><td align="center"><b>2</b></td><td><a href="https://github.com/metacoglabs/hypergraph/pull/92">Recovery checkpoints</a> and <a href="https://github.com/metacoglabs/hypergraph/pull/106">durable retries</a></td></tr>
     <tr><td><a href="https://github.com/vitest-dev/vitest"><img src="./assets/org-vitest-dev.png" width="26" height="26" alt="Vitest organization logo" /> <b>Vitest</b></a></td><td align="center"><b>2</b></td><td><a href="https://github.com/vitest-dev/vitest/pull/9213">Nested test selection</a> and <a href="https://github.com/vitest-dev/vitest/pull/9214">typecheck diagnostics</a></td></tr>
